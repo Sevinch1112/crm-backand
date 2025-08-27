@@ -10,9 +10,20 @@ def create_user_profile(sender, instance, created, **kwargs):
     """
     if created:
         if instance.is_student:
-            StudentProfile.objects.create(user=instance)
+            # Agar birth_date yoki parent_phone berilmagan bo'lsa default qiymat
+            StudentProfile.objects.create(
+                user=instance,
+                birth_date=None,
+                parent_name='Unknown',
+                parent_phone=None,
+                address='Unknown'
+            )
         else:
-            EmployeeProfile.objects.create(user=instance)
+            EmployeeProfile.objects.create(
+                user=instance,
+                birth_date=None,
+                position='Unknown'
+            )
 
 
 @receiver(post_save, sender=User)

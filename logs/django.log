@@ -2286,3 +2286,708 @@ Traceback (most recent call last):
         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AttributeError: 'NoneType' object has no attribute '_meta'
 Not Found: /favicon.ico
+Watching for file changes with StatReloader
+Not Found: /
+Not Found: /+
+Not Found: /
+Not Found: /api/groups
+Not Found: /api/
+view's StudentDocumentDetailView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\students\views.py", line 91, in get_queryset
+    if self.request.user.role == User.STUDENT:
+       ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AnonymousUser' object has no attribute 'role'
+view's StudentNoteDetailView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\students\views.py", line 129, in get_queryset
+    if self.request.user.role == User.STUDENT:
+       ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AnonymousUser' object has no attribute 'role'
+view's StudentProgressDetailView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\students\views.py", line 169, in get_queryset
+    if self.request.user.role == User.STUDENT:
+       ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AnonymousUser' object has no attribute 'role'
+view's StudentDocumentDetailView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\students\views.py", line 91, in get_queryset
+    if self.request.user.role == User.STUDENT:
+       ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AnonymousUser' object has no attribute 'role'
+view's StudentNoteDetailView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\students\views.py", line 129, in get_queryset
+    if self.request.user.role == User.STUDENT:
+       ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AnonymousUser' object has no attribute 'role'
+view's StudentProgressDetailView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\students\views.py", line 169, in get_queryset
+    if self.request.user.role == User.STUDENT:
+       ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AnonymousUser' object has no attribute 'role'
+view's StudentDocumentDetailView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\students\views.py", line 91, in get_queryset
+    if self.request.user.role == User.STUDENT:
+       ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AnonymousUser' object has no attribute 'role'
+view's StudentNoteDetailView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\students\views.py", line 129, in get_queryset
+    if self.request.user.role == User.STUDENT:
+       ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AnonymousUser' object has no attribute 'role'
+view's StudentProgressDetailView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\students\views.py", line 169, in get_queryset
+    if self.request.user.role == User.STUDENT:
+       ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AnonymousUser' object has no attribute 'role'
+view's StudentDocumentDetailView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\students\views.py", line 91, in get_queryset
+    if self.request.user.role == User.STUDENT:
+       ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AnonymousUser' object has no attribute 'role'
+view's StudentNoteDetailView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\students\views.py", line 129, in get_queryset
+    if self.request.user.role == User.STUDENT:
+       ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AnonymousUser' object has no attribute 'role'
+view's StudentProgressDetailView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\students\views.py", line 169, in get_queryset
+    if self.request.user.role == User.STUDENT:
+       ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AnonymousUser' object has no attribute 'role'
+view's LogoutView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\generics.py", line 112, in get_serializer
+    serializer_class = self.get_serializer_class()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\generics.py", line 126, in get_serializer_class
+    assert self.serializer_class is not None, (
+AssertionError: 'LogoutView' should either include a `serializer_class` attribute, or override the `get_serializer_class()` method.
+view's LogoutView raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+           ^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\generics.py", line 112, in get_serializer
+    serializer_class = self.get_serializer_class()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\generics.py", line 126, in get_serializer_class
+    assert self.serializer_class is not None, (
+AssertionError: 'LogoutView' should either include a `serializer_class` attribute, or override the `get_serializer_class()` method.
+Internal Server Error: /swagger/
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\views.py", line 112, in get
+    schema = generator.get_schema(request, self.public)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\generators.py", line 276, in get_schema
+    paths, prefix = self.get_paths(endpoints, components, request, public)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\generators.py", line 482, in get_paths
+    operation = self.get_operation(view, path, prefix, method, components, request)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\generators.py", line 524, in get_operation
+    operation = view_inspector.get_operation(operation_keys)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\view.py", line 32, in get_operation
+    body = self.get_request_body_parameters(consumes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\view.py", line 85, in get_request_body_parameters
+    schema = self.get_request_body_schema(serializer)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\view.py", line 142, in get_request_body_schema
+    return self.serializer_to_schema(serializer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 438, in serializer_to_schema
+    return self.probe_inspectors(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 110, in probe_inspectors
+    result = method(obj, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\field.py", line 49, in get_schema
+    return self.probe_field_inspectors(serializer, openapi.Schema, self.use_definitions)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 228, in probe_field_inspectors
+    return self.probe_inspectors(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 110, in probe_inspectors
+    result = method(obj, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\drf_yasg\inspectors\field.py", line 148, in field_to_swagger_object
+    raise SwaggerGenerationError(
+drf_yasg.errors.SwaggerGenerationError: Schema for <class 'apps.accounts.serializers.CustomTokenObtainPairSerializer'> would override distinct serializer <class 'authentication.serializers.CustomTokenObtainPairSerializer'> because they implicitly share the same ref_name; explicitly set the ref_name attribute on both serializers' Meta classes
+Watching for file changes with StatReloader
+Not Found: /
+Not Found: /
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\config\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /api/accounts/
+Not Found: /
+Not Found: /api/users/
+Not Found: /
+Not Found: /api/auth/
+Watching for file changes with StatReloader
+Not Found: /
+Not Found: /
+Internal Server Error: /admin/courses/course/add/
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\forms\forms.py", line 178, in __getitem__
+    field = self.fields[name]
+            ~~~~~~~~~~~^^^^^^
+KeyError: 'slug'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 688, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\decorators.py", line 134, in _wrapper_view
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\views\decorators\cache.py", line 62, in _wrapper_view_func
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\sites.py", line 242, in inner
+    return view(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1886, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\decorators.py", line 46, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\decorators.py", line 134, in _wrapper_view
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1747, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1828, in _changeform_view
+    admin_form = helpers.AdminForm(
+                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\helpers.py", line 52, in __init__
+    self.prepopulated_fields = [
+                               ^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\helpers.py", line 53, in <listcomp>
+    {"field": form[field_name], "dependencies": [form[f] for f in dependencies]}
+              ~~~~^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\forms\forms.py", line 180, in __getitem__
+    raise KeyError(
+KeyError: "Key 'slug' not found in 'CourseForm'. Choices are: description, duration_months, is_active, price_monthly, title."
+Not Found: /api/users/
+Unauthorized: /api/users/register/
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\config\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\config\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\config\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\config\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\config\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\config\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\config\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\users\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\users\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\users\views.py changed, reloading.
+Watching for file changes with StatReloader
+Unauthorized: /api/users/
+Unauthorized: /api/users/register/
+Unauthorized: /api/users/register/
+Unauthorized: /api/users/register/
+Unauthorized: /api/users/register/
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\accounts\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\accounts\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Unauthorized: /api/users/register/
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\config\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\apps\accounts\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\config\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Bad Request: /api/users/register/
+C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\config\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /
+Not Found: /favicon.ico
+Not Found: /
+Not Found: /
+Internal Server Error: /admin/courses/course/add/
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\forms\forms.py", line 178, in __getitem__
+    field = self.fields[name]
+            ~~~~~~~~~~~^^^^^^
+KeyError: 'slug'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 688, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\decorators.py", line 134, in _wrapper_view
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\views\decorators\cache.py", line 62, in _wrapper_view_func
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\sites.py", line 242, in inner
+    return view(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1886, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\decorators.py", line 46, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\decorators.py", line 134, in _wrapper_view
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1747, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1828, in _changeform_view
+    admin_form = helpers.AdminForm(
+                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\helpers.py", line 52, in __init__
+    self.prepopulated_fields = [
+                               ^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\helpers.py", line 53, in <listcomp>
+    {"field": form[field_name], "dependencies": [form[f] for f in dependencies]}
+              ~~~~^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\forms\forms.py", line 180, in __getitem__
+    raise KeyError(
+KeyError: "Key 'slug' not found in 'CourseForm'. Choices are: description, duration_months, is_active, price_monthly, title."
+Not Found: /api/auth/
+Not Found: /api/login/
+Bad Request: /api/users/register/
+Not Found: /api/courses/popular/
+Not Found: /api/statistics/
+Not Found: /api/testimonials/
+Not Found: /api/testimonials/
+Not Found: /api/statistics/
+Not Found: /api/courses/popular/
+Not Found: /api/users/auth/login/
+Not Found: /login
+Not Found: /api/
+Method Not Allowed: /api/users/register/
+Bad Request: /api/users/register/
+Method Not Allowed: /api/users/login/
+Internal Server Error: /admin/courses/course/add/
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\forms\forms.py", line 178, in __getitem__
+    field = self.fields[name]
+            ~~~~~~~~~~~^^^^^^
+KeyError: 'slug'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 688, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\decorators.py", line 134, in _wrapper_view
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\views\decorators\cache.py", line 62, in _wrapper_view_func
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\sites.py", line 242, in inner
+    return view(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1886, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\decorators.py", line 46, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\decorators.py", line 134, in _wrapper_view
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1747, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1828, in _changeform_view
+    admin_form = helpers.AdminForm(
+                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\helpers.py", line 52, in __init__
+    self.prepopulated_fields = [
+                               ^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\contrib\admin\helpers.py", line 53, in <listcomp>
+    {"field": form[field_name], "dependencies": [form[f] for f in dependencies]}
+              ~~~~^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\forms\forms.py", line 180, in __getitem__
+    raise KeyError(
+KeyError: "Key 'slug' not found in 'CourseForm'. Choices are: description, duration_months, is_active, price_monthly, title."
+Not Found: /api/users/auth/login/
+Internal Server Error: /api/auth/register/
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\generics.py", line 194, in post
+    return self.create(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 18, in create
+    serializer.is_valid(raise_exception=True)
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 444, in run_validation
+    value = self.to_internal_value(data)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 497, in to_internal_value
+    for field in fields:
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 380, in _writable_fields
+    for field in self.fields.values():
+                 ^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1080, in get_fields
+    info = model_meta.get_field_info(model)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\utils\model_meta.py", line 39, in get_field_info
+    forward_relations = _get_forward_relationships(opts)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\utils\model_meta.py", line 96, in _get_forward_relationships
+    not field.remote_field.through._meta.auto_created
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '_meta'
+Internal Server Error: /api/auth/register/
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\generics.py", line 194, in post
+    return self.create(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 18, in create
+    serializer.is_valid(raise_exception=True)
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 444, in run_validation
+    value = self.to_internal_value(data)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 497, in to_internal_value
+    for field in fields:
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 380, in _writable_fields
+    for field in self.fields.values():
+                 ^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1080, in get_fields
+    info = model_meta.get_field_info(model)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\utils\model_meta.py", line 39, in get_field_info
+    forward_relations = _get_forward_relationships(opts)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\utils\model_meta.py", line 96, in _get_forward_relationships
+    not field.remote_field.through._meta.auto_created
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '_meta'
+Internal Server Error: /api/auth/register/
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\generics.py", line 194, in post
+    return self.create(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 18, in create
+    serializer.is_valid(raise_exception=True)
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 444, in run_validation
+    value = self.to_internal_value(data)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 497, in to_internal_value
+    for field in fields:
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 380, in _writable_fields
+    for field in self.fields.values():
+                 ^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1080, in get_fields
+    info = model_meta.get_field_info(model)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\utils\model_meta.py", line 39, in get_field_info
+    forward_relations = _get_forward_relationships(opts)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\utils\model_meta.py", line 96, in _get_forward_relationships
+    not field.remote_field.through._meta.auto_created
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '_meta'
+Internal Server Error: /api/auth/register/
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\response.py", line 74, in rendered_content
+    ret = renderer.render(self.data, accepted_media_type, context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\renderers.py", line 731, in render
+    context = self.get_context(data, accepted_media_type, renderer_context)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\renderers.py", line 662, in get_context
+    raw_data_post_form = self.get_raw_data_form(data, view, 'POST', request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\renderers.py", line 569, in get_raw_data_form
+    data = serializer.data.copy()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 573, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 255, in data
+    self._data = self.get_initial()
+                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 423, in get_initial
+    for field in self.fields.values()
+                 ^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1080, in get_fields
+    info = model_meta.get_field_info(model)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\utils\model_meta.py", line 39, in get_field_info
+    forward_relations = _get_forward_relationships(opts)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\utils\model_meta.py", line 96, in _get_forward_relationships
+    not field.remote_field.through._meta.auto_created
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '_meta'
+Internal Server Error: /api/auth/register/
+Traceback (most recent call last):
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\generics.py", line 194, in post
+    return self.create(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 18, in create
+    serializer.is_valid(raise_exception=True)
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 444, in run_validation
+    value = self.to_internal_value(data)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 497, in to_internal_value
+    for field in fields:
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 380, in _writable_fields
+    for field in self.fields.values():
+                 ^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1080, in get_fields
+    info = model_meta.get_field_info(model)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\utils\model_meta.py", line 39, in get_field_info
+    forward_relations = _get_forward_relationships(opts)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TIMII-6\Desktop\Sevinch python\7-oy\crmda loyiha\backend\venv\Lib\site-packages\rest_framework\utils\model_meta.py", line 96, in _get_forward_relationships
+    not field.remote_field.through._meta.auto_created
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '_meta'
+Not Found: /api/user/register/
+Not Found: /api/user/register/
+Not Found: /api/user/register/

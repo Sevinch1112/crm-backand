@@ -19,7 +19,7 @@ schema_view = get_schema_view(
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/users/', include('users.urls')),
+    path('api/users/', include('apps.accounts.urls')),
     # Authentication uchun alohida yo‘l
     path('api/auth/', include("authentication.urls")),
     

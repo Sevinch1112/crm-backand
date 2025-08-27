@@ -37,6 +37,8 @@ class User(AbstractUser):
         validators=[phone_regex],
         max_length=13,
         unique=True,
+        blank=True,
+        null=True,
         help_text="Phone number in format: +998901234567"
     )
     is_active = models.BooleanField(default=True)
@@ -118,14 +120,16 @@ class StudentProfile(TimeStampedModel):
         on_delete=models.CASCADE,
         related_name='student_profile'
     )
-    parent_name = models.CharField(max_length=100)
+    parent_name = models.CharField(max_length=100, blank=True)
     parent_phone = models.CharField(
         validators=[User.phone_regex],
         max_length=13,
+        blank=True,
+        null=True,
         help_text="Parent phone number in format: +998901234567"
     )
-    address = models.TextField()
-    birth_date = models.DateField()
+    address = models.TextField(blank=True)
+    birth_date = models.DateField(null=True, blank=True)
     avatar = models.ImageField(
         upload_to='students/avatars/',
         null=True,

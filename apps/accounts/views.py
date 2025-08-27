@@ -25,50 +25,42 @@ class CustomTokenObtainPairView(TokenObtainPairView):
     serializer_class = CustomTokenObtainPairSerializer
 
 
-# ---------------------- REGISTER ----------------------
 class RegisterSerializer(serializers.ModelSerializer):
     password2 = serializers.CharField(write_only=True, required=True)
 
     class Meta:
         model = User
-        fields = ('username', 'email', 'first_name', 'last_name', 'role', 'phone', 'password', 'password2')
+        fields = ('username', 'email', 'password', 'password2')
         extra_kwargs = {
             'password': {'write_only': True},
         }
 
     def validate(self, attrs):
         if attrs['password'] != attrs['password2']:
-            raise serializers.ValidationError({"password": "Parollar mos kelmaydi"})
-        if attrs.get('role') not in ['student', 'employee']:
-            raise serializers.ValidationError({"role": "Role invalid, faqat 'student' yoki 'employee'"})
+            raise serializers.ValidationError({"password": "Password fields didn't match."})
         return attrs
 
     def create(self, validated_data):
         validated_data.pop('password2')
-        password = validated_data.pop('password')
         user = User.objects.create_user(**validated_data)
-        user.set_password(password)
-        user.save()
         return user
 
 
 class RegisterView(generics.CreateAPIView):
-    """
-    API endpoint for user registration
-    """
     queryset = User.objects.all()
-    permission_classes = [permissions.AllowAny]
+    permission_classes = [permissions.AllowAny]  # <- muhim
     serializer_class = RegisterSerializer
 
 
-# ---------------------- LOGOUT ----------------------
 class LogoutView(generics.GenericAPIView):
     """
     Logout by blacklisting refresh token
     """
     permission_classes = [permissions.IsAuthenticated]
 
-    @extend_schema(responses={204: None})
+    @extend_schema(
+        responses={204: None}
+    )
     def post(self, request):
         try:
             refresh_token = request.data.get('refresh')
@@ -79,8 +71,10 @@ class LogoutView(generics.GenericAPIView):
             return Response(status=status.HTTP_400_BAD_REQUEST)
 
 
-# ---------------------- USER LIST / CREATE ----------------------
 class UserListCreateView(AuditableViewSetMixin, generics.ListCreateAPIView):
+    """
+    List all users or create a new user
+    """
     queryset = User.objects.all().select_related('employee_profile', 'student_profile')
     filter_backends = [DjangoFilterBackend, filters.SearchFilter, filters.OrderingFilter]
     filterset_fields = ['role', 'is_active']
@@ -101,8 +95,10 @@ class UserListCreateView(AuditableViewSetMixin, generics.ListCreateAPIView):
         return [permission() for permission in permission_classes]
 
 
-# ---------------------- USER DETAIL ----------------------
 class UserDetailView(generics.RetrieveUpdateDestroyAPIView):
+    """
+    Retrieve, update or delete a user
+    """
     queryset = User.objects.all().select_related('employee_profile', 'student_profile')
     permission_classes = [IsSelfOrAdmin]
 
@@ -112,8 +108,10 @@ class UserDetailView(generics.RetrieveUpdateDestroyAPIView):
         return UserSerializer
 
 
-# ---------------------- USER PROFILE ----------------------
 class UserProfileView(generics.RetrieveUpdateAPIView):
+    """
+    View for users to manage their own profile
+    """
     serializer_class = UserUpdateSerializer
     permission_classes = [permissions.IsAuthenticated]
 
@@ -121,40 +119,61 @@ class UserProfileView(generics.RetrieveUpdateAPIView):
         return self.request.user
 
 
-# ---------------------- CHANGE PASSWORD ----------------------
-@extend_schema(request=PasswordChangeSerializer, responses={200: {'description': 'Password changed successfully'}})
+@extend_schema(
+    request=PasswordChangeSerializer,
+    responses={200: {'description': 'Password changed successfully'}}
+)
 @api_view(['POST'])
 @permission_classes([permissions.IsAuthenticated])
 def change_password(request):
+    """
+    Change user password
+    """
     serializer = PasswordChangeSerializer(data=request.data, context={'request': request})
+
     if serializer.is_valid():
         user = request.user
         user.set_password(serializer.validated_data['new_password'])
         user.save()
-        return Response({'message': 'Password changed successfully'}, status=status.HTTP_200_OK)
+
+        return Response({
+            'message': 'Password changed successfully'
+        }, status=status.HTTP_200_OK)
+
     return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
 
 
-# ---------------------- CURRENT USER ----------------------
-@extend_schema(responses={200: UserSerializer})
+@extend_schema(
+    responses={200: UserSerializer}
+)
 @api_view(['GET'])
 @permission_classes([permissions.IsAuthenticated])
 def current_user(request):
+    """
+    Get current authenticated user information
+    """
     serializer = UserSerializer(request.user, context={'request': request})
     return Response(serializer.data)
 
 
-# ---------------------- USERS BY ROLE ----------------------
 @extend_schema(
-    parameters=[OpenApiParameter('role', str, description='Filter by user role')],
+    parameters=[
+        OpenApiParameter('role', str, description='Filter by user role'),
+    ],
     responses={200: UserSerializer(many=True)}
 )
 @api_view(['GET'])
 @permission_classes([permissions.IsAuthenticated])
 def users_by_role(request):
+    """
+    Get users filtered by role
+    """
     role = request.query_params.get('role')
     if not role:
         return Response({'error': 'Role parameter is required'}, status=status.HTTP_400_BAD_REQUEST)
-    users = User.objects.filter(role=role, is_active=True).select_related('employee_profile', 'student_profile')
+
+    users = User.objects.filter(role=role, is_active=True).select_related(
+        'employee_profile', 'student_profile'
+    )
     serializer = UserSerializer(users, many=True, context={'request': request})
     return Response(serializer.data)
