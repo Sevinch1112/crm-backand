@@ -10,7 +10,7 @@ class User(AbstractUser):
     Custom User model with role-based access
     """
     SUPER_ADMIN = 'superadmin'
-    ADMINISTRATOR = 'administrator'
+    ADMINISTRATOR = 'Administrator'
     TEACHER = 'teacher'
     ACCOUNTANT = 'accountant'
     STUDENT = 'student'

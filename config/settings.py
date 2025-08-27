@@ -27,7 +27,18 @@ SECRET_KEY = 'django-insecure-e)_%b^#50i+gr(anq3me_6ie!6o!!qtmd=*a+#0l39#%^=-sog
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = config('DEBUG', default=True, cast=bool)
 
-ALLOWED_HOSTS = config('ALLOWED_HOSTS', default='localhost,127.0.0.1').split(',')
+# ALLOWED_HOSTS = config('ALLOWED_HOSTS', default='localhost,127.0.0.1').split(',')
+
+# config/settings.py
+
+ALLOWED_HOSTS = [
+    "127.0.0.1",
+    "localhost",
+    "0.0.0.0",
+    "192.168.100.10",  # <-- LAN IP manzilingizni shu yerga qo‘shing
+]
+
+
 
 
 # Application definition
@@ -48,6 +59,8 @@ THIRD_PARTY_APPS = [
     'corsheaders',
     'drf_spectacular',
     'simple_history',
+    'drf_yasg',
+    'authentication',
 ]
 LOCAL_APPS = [
     'apps.core',
@@ -58,6 +71,8 @@ LOCAL_APPS = [
     'apps.groups',
     'apps.students',
     'apps.payments',
+    'apps.stats',
+
     # 'apps.attendance',
     # 'apps.exams',
     # 'apps.messaging',

@@ -1,36 +1,17 @@
 from rest_framework import serializers
 from rest_framework_simplejwt.serializers import TokenObtainPairSerializer
-from django.contrib.auth import authenticate
 from django.contrib.auth.password_validation import validate_password
 from .models import User, EmployeeProfile, StudentProfile
 from apps.core.utils import mask_phone_number
 
-
+# --- JWT Serializer ---
 class CustomTokenObtainPairSerializer(TokenObtainPairSerializer):
-    """
-    Custom JWT token serializer with additional user info
-    """
     def validate(self, attrs):
         data = super().validate(attrs)
-        
-        # Add custom claims
-        data['user'] = {
-            'id': self.user.id,
-            'username': self.user.username,
-            'email': self.user.email,
-            'first_name': self.user.first_name,
-            'last_name': self.user.last_name,
-            'role': self.user.role,
-            'phone': mask_phone_number(self.user.phone),
-        }
-        
         return data
 
-
+# --- Profile Serializers ---
 class EmployeeProfileSerializer(serializers.ModelSerializer):
-    """
-    Serializer for employee profiles
-    """
     class Meta:
         model = EmployeeProfile
         fields = [
@@ -38,17 +19,11 @@ class EmployeeProfileSerializer(serializers.ModelSerializer):
             'passport_issued_by', 'passport_issued_date', 'address',
             'birth_date', 'hire_date', 'salary'
         ]
-        extra_kwargs = {
-            'salary': {'write_only': True}  # Hide salary from read operations
-        }
-
+        extra_kwargs = {'salary': {'write_only': True}}
 
 class StudentProfileSerializer(serializers.ModelSerializer):
-    """
-    Serializer for student profiles
-    """
     avatar_url = serializers.SerializerMethodField()
-    
+
     class Meta:
         model = StudentProfile
         fields = [
@@ -56,7 +31,7 @@ class StudentProfileSerializer(serializers.ModelSerializer):
             'avatar', 'avatar_url', 'emergency_contact', 'emergency_phone',
             'medical_info'
         ]
-    
+
     def get_avatar_url(self, obj):
         if obj.avatar:
             request = self.context.get('request')
@@ -64,15 +39,12 @@ class StudentProfileSerializer(serializers.ModelSerializer):
                 return request.build_absolute_uri(obj.avatar.url)
         return None
 
-
+# --- User Serializers ---
 class UserSerializer(serializers.ModelSerializer):
-    """
-    Serializer for User model
-    """
     employee_profile = EmployeeProfileSerializer(read_only=True)
     student_profile = StudentProfileSerializer(read_only=True)
     phone_masked = serializers.SerializerMethodField()
-    
+
     class Meta:
         model = User
         fields = [
@@ -80,106 +52,86 @@ class UserSerializer(serializers.ModelSerializer):
             'role', 'phone', 'phone_masked', 'is_active', 'date_joined',
             'employee_profile', 'student_profile'
         ]
-        extra_kwargs = {
-            'phone': {'write_only': True}  # Hide real phone number
-        }
-    
+        extra_kwargs = {'phone': {'write_only': True}}
+
     def get_phone_masked(self, obj):
         return mask_phone_number(obj.phone)
 
-
+# --- User Create Serializer ---
 class UserCreateSerializer(serializers.ModelSerializer):
-    """
-    Serializer for creating new users
-    """
     password = serializers.CharField(write_only=True, validators=[validate_password])
-    password_confirm = serializers.CharField(write_only=True)
-    
+    password2 = serializers.CharField(write_only=True)
+
     class Meta:
         model = User
         fields = [
             'username', 'email', 'first_name', 'last_name',
-            'role', 'phone', 'password', 'password_confirm'
+            'role', 'phone', 'password', 'password2'
         ]
-    
+
     def validate(self, attrs):
-        if attrs['password'] != attrs['password_confirm']:
-            raise serializers.ValidationError("Passwords don't match")
+        if attrs['password'] != attrs['password2']:
+            raise serializers.ValidationError({"password": "Parollar mos kelmaydi"})
+        if attrs.get('role') not in ['student', 'employee']:
+            raise serializers.ValidationError({"role": "Role invalid, faqat 'student' yoki 'employee'"})
         return attrs
-    
+
     def create(self, validated_data):
-        validated_data.pop('password_confirm')
+        validated_data.pop('password2')
         password = validated_data.pop('password')
-        
         user = User.objects.create_user(**validated_data)
         user.set_password(password)
         user.save()
-        
         return user
 
-
+# --- User Update Serializer ---
 class UserUpdateSerializer(serializers.ModelSerializer):
-    """
-    Serializer for updating user information
-    """
     employee_profile = EmployeeProfileSerializer(required=False)
     student_profile = StudentProfileSerializer(required=False)
-    
+
     class Meta:
         model = User
         fields = [
             'email', 'first_name', 'last_name', 'phone',
             'employee_profile', 'student_profile'
         ]
-    
+
     def update(self, instance, validated_data):
-        # Handle profile updates
         employee_profile_data = validated_data.pop('employee_profile', None)
         student_profile_data = validated_data.pop('student_profile', None)
-        
-        # Update user fields
+
         for attr, value in validated_data.items():
             setattr(instance, attr, value)
         instance.save()
-        
-        # Update appropriate profile
+
         if employee_profile_data and hasattr(instance, 'employee_profile'):
-            profile_serializer = EmployeeProfileSerializer(
-                instance.employee_profile,
-                data=employee_profile_data,
-                partial=True
+            serializer = EmployeeProfileSerializer(
+                instance.employee_profile, data=employee_profile_data, partial=True
             )
-            if profile_serializer.is_valid():
-                profile_serializer.save()
-        
+            if serializer.is_valid():
+                serializer.save()
+
         if student_profile_data and hasattr(instance, 'student_profile'):
-            profile_serializer = StudentProfileSerializer(
-                instance.student_profile,
-                data=student_profile_data,
-                partial=True,
-                context=self.context
+            serializer = StudentProfileSerializer(
+                instance.student_profile, data=student_profile_data, partial=True, context=self.context
             )
-            if profile_serializer.is_valid():
-                profile_serializer.save()
-        
+            if serializer.is_valid():
+                serializer.save()
         return instance
 
-
+# --- Password Change Serializer ---
 class PasswordChangeSerializer(serializers.Serializer):
-    """
-    Serializer for changing password
-    """
     old_password = serializers.CharField(required=True)
     new_password = serializers.CharField(required=True, validators=[validate_password])
-    new_password_confirm = serializers.CharField(required=True)
-    
+    new_password2 = serializers.CharField(required=True)
+
     def validate(self, attrs):
-        if attrs['new_password'] != attrs['new_password_confirm']:
-            raise serializers.ValidationError("New passwords don't match")
+        if attrs['new_password'] != attrs['new_password2']:
+            raise serializers.ValidationError({"new_password": "Yangi parollar mos kelmaydi"})
         return attrs
-    
+
     def validate_old_password(self, value):
         user = self.context['request'].user
         if not user.check_password(value):
-            raise serializers.ValidationError("Old password is incorrect")
+            raise serializers.ValidationError({"old_password": "Eski parol noto‘g‘ri"})
         return value
